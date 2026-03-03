@@ -18,6 +18,7 @@ Contributions are welcome. Please read the [contribution guidelines](contributin
 - [How To Use](#how-to-use)
 - [Lisp Environments](#lisp-environments)
 - [Online References](#online-references)
+- [Online Courses](#online-courses)
 - [Online Books](#online-books)
 - [Offline Books](#offline-books)
 - [Online Community](#online-community)
@@ -27,7 +28,7 @@ Contributions are welcome. Please read the [contribution guidelines](contributin
 
 ## How To Use
 1. Get a Lisp environment.
-2. Bookmark the [The Common Lisp Hyperspec](http://www.lispworks.com/documentation/common-lisp.html).
+2. Bookmark the [The Common Lisp Hyperspec](http://www.lispworks.com/documentation/common-lisp.html) or its sibling the [Community Spec](https://cl-community-spec.github.io/pages/index.html).
 3. Download and work through a Lisp book of an appropriate level. Type the examples and play with the code. Feel free to switch books and try a different one.
 4. Try out [Exercism](https://exercism.org/tracks/common-lisp).
 5. If you get stuck, find an online community and [ask smart questions](http://www.catb.org/esr/faqs/smart-questions.html).
@@ -36,13 +37,20 @@ Contributions are welcome. Please read the [contribution guidelines](contributin
 
 ## Lisp Environments
 You can run a Lisp implementation directly, but an editing environment makes the experience easier.
+- better REPL
+  - [ICL](https://github.com/atgreen/icl), Interactive Common Lisp, is
+    an enhanced REPL for the terminal and the browser. It works with any
+    implementation you have on your system. It brings a *lot* of nice
+    features.
 - Prepackaged environments
   - [Portacle](https://shinmera.github.io/portacle/) - A portable and multiplatform Common Lisp environment. It ships a slightly customized Emacs with SLIME, SBCL (a popular Common Lisp implementation), Quicklisp and Git. No installation needed, so it's a very quick and easy way to get going.
-  - [Lispbox](https://common-lisp.net/project/lispbox/) - An IDE (Emacs + SLIME), Common Lisp implementation (Clozure Common Lisp) and library manager (Quicklisp), pre-packaged as archives for Windows, macOS and Linux. Descendant of "Lisp in a Box" [mentioned](http://www.gigamonkeys.com/book/lather-rinse-repeat-a-tour-of-the-repl.html) in Practical Common Lisp.
+  - on Windows, see [plain-common-lisp](https://github.com/pascalcombier/plain-common-lisp/),
+    a crafted, easy-to-install Common Lisp environment. It ships Emacs, SBCL, Slime, Quicklisp.
+  - for the Pulsar (ex Atom) editor, use [SLIMA](https://github.com/neil-lindquist/slima).
+  - to discover what is available for VSCode, the Intellij suite, Zed or again Sublime Text, see the [Common Lisp Cookbook: editors support](https://lispcookbook.github.io/cl-cookbook/editor-support.html).
   - [Lispworks Personal Edition](http://www.lispworks.com/downloads/) - A non-Emacs based IDE for LispWorks Lisp, with some restrictions.
   - [Allegro Common Lisp](https://franz.com/products/allegrocl/) - Has a free [Express Edition](https://franz.com/downloads/clp/survey) IDE, and [training videos on YouTube](https://www.youtube.com/channel/UCN36UrxtyNBJPaG0kmBJNRw).
 - For advanced users
-  - [Articulate Common Lisp](http://articulate-lisp.com) - A HOWTO for putting together a Lisp environment, and has information on [useful libraries](http://articulate-lisp.com/project/abcs.html) and how to [structure projects](http://articulate-lisp.com/project/new-project.html).
   - If you're an experienced [Emacs](https://www.gnu.org/software/emacs/) user, you can just install [SLIME](https://common-lisp.net/project/slime/) and a [supported Common Lisp implementation](https://common-lisp.net/project/slime/doc/html/Platforms.html#Platforms). See the [SLIME manual](https://common-lisp.net/project/slime/doc/html/) for more details.
   - The Common Lisp Cookbook has more information about [installing an implementation](https://lispcookbook.github.io/cl-cookbook/getting-started.html) using an implementation manager like [Roswell](https://github.com/roswell/roswell/wiki), or on Docker.
 
@@ -58,6 +66,10 @@ You can run a Lisp implementation directly, but an editing environment makes the
   - [Stack Overflow on CLtL2](https://stackoverflow.com/questions/108537/what-are-the-main-differences-between-cltl2-and-ansi-cl) - Some recommend using CLtL2 for insight and inspiration, but to use the CLHS when programming.
   - [A list of differences between CLtL2 and the ANSI Common Lisp specification.](http://linuxfinances.info/info/commonlisp.html#AEN9679)
   - [Chapter 28](https://www.cs.cmu.edu/Groups/AI/html/cltl/clm/node260.html#SECTION003200000000000000000) - Covers the Common Lisp Object System.
+
+## Online courses
+- [Common Lisp programming: learn lisp efficiently](https://www.udemy.com/course/common-lisp-programming/?referralCode=2F3D698BBC4326F94358) is an online course on Udemy (paywall, free extracts), with 9+ hours of content, covering a wide range of essential topics (getting started, data structures, variables, functions, conditionals, iteration, CLOS, macros…). It was created by the Cookbook's main contributor. [More info and coupons](https://github.com/vindarel/common-lisp-course-in-videos/).
+- [Full course for Beginners](https://www.youtube.com/watch?v=cKK-Y1-jAHM) on FreeCodeCamp's Youtube channel. 3 hours of content.
 
 ## Online Books
 These books that are freely accessible online, arranged roughly in order from basic to advanced:
@@ -101,9 +113,11 @@ These are books that you'll have to buy, or borrow from a library.
 ## Library Management
 These aren't libraries, but can help you find and install other libraries.
 - [Quicklisp](https://www.quicklisp.org/beta) - A package management platform for Lisp libraries.
+* [ocicl](https://github.com/ocicl/ocicl) - A new take on dependency management with novel features:
+  * project-local dependencies, code linting, project scaffolding, LLM-generated summaries of changes between package versions
+  * securely distributed packages over TLS, all software packaged as OCI-compliant artifacts, and more.
 - [Quickdocs](http://quickdocs.org) - Documentation for projects in Quicklisp.
-- [State of the Common Lisp Ecosystem, 2015](http://borretti.me/article/common-lisp-sotu-2015) - Article about what libraries you should use, and why.
-- [Articulate Common Lisp](http://articulate-lisp.com/project/abcs.html) - Lists some useful libraries.
+- [These Years in Common Lisp: 2023-2024 in review](https://lisp-journey.gitlab.io/blog/these-years-in-common-lisp-2023-2024-in-review/), [2022](https://lisp-journey.gitlab.io/blog/these-years-in-common-lisp-2022-in-review/), [State of the ecosystem, 2020](https://lisp-journey.gitlab.io/blog/state-of-the-common-lisp-ecosystem-2020/), [State of the Common Lisp Ecosystem, 2015](http://borretti.me/article/common-lisp-sotu-2015) - Articles about what libraries you should use, and why.
 
 
 ## Common Lisp Implementations
